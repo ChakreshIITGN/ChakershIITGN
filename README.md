@@ -12,9 +12,9 @@ The short version: I'm equally comfortable proving why a method works and shippi
 
 ### What I build
 
-- **Private, secure LLM systems** — a locally deployed pipeline that ingests unstructured document collections, constructs a semantic representation space, and exposes it through an interactive dashboard, so non-technical teams can explore and compare large corpora with nothing leaving their own infrastructure (no external APIs).
-- **Production data pipelines** — end-to-end ELT in dbt · SQL · Python, with the testing, validation, and quality gates that let analytics and ML run reproducibly in production rather than only in a notebook.
-- **Graph & network analytics** — applying network-science methods to problems most teams flatten into tables, surfacing the structure, drivers, and relationships that flat models miss.
+- **Private, secure LLM systems** : a locally deployed pipeline that ingests unstructured document collections, constructs a semantic representation space, and exposes it through an interactive dashboard, so non-technical teams can explore and compare large corpora with nothing leaving their own infrastructure (no external APIs).
+- **Production data pipelines** : end-to-end ELT in dbt · SQL · Python, with the testing, validation, and quality gates that let analytics and ML run reproducibly in production rather than only in a notebook.
+- **Graph & network analytics** : applying network-science methods to problems most teams flatten into tables, surfacing the structure, drivers, and relationships that flat models miss.
 
 ### Selected research code
 
@@ -27,13 +27,13 @@ A sample of the thinking behind my [publications](https://scholar.google.com/cit
 
 ### Toolkit
 
-Python · SQL · dbt · MLflow · Neo4j · the Apache ecosystem · R · C++
+Python · SQL · dbt · MLflow · Neo4j · the Apache ecosystem
 LLMs (local & secure deployment) · RAG · embeddings · MCP workflows · NLP
 Network analysis · statistical modeling · causal inference · MLOps · CI/CD
 
 ### Background
 
-PhD Physics, Complex Systems — IIT Gandhinagar · Postdoctoral researcher, INSERM – Université Paris Cité (NLP, ML, and network analysis across 1.5M+ records) · now in consulting, Munich.
+PhD Physics, Complex Systems IIT Gandhinagar · Postdoctoral researcher, INSERM Université Paris Cité (NLP, ML, and network analysis across 1.5M+ records) · now in consulting, Munich.
 
 ### Elsewhere
 
