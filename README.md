@@ -37,4 +37,4 @@ PhD Physics, Complex Systems IIT Gandhinagar · Postdoctoral researcher, INSERM 
 
 ### Elsewhere
 
-[Website](https://chakreshiitgn.github.io/) · [LinkedIn](https://www.linkedin.com/in/chakresh-kr-singh) · [Google Scholar](https://scholar.google.com/citations?user=VXZBJV4AAAAJ) · chakresh.kr.singh@gmail.com
+[Website](https://chakreshkrsingh.com) · [LinkedIn](https://www.linkedin.com/in/chakresh-kr-singh) · [Google Scholar](https://scholar.google.com/citations?user=VXZBJV4AAAAJ) · chakresh.kr.singh@gmail.com
